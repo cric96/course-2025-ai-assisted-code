@@ -1,0 +1,118 @@
+Data,Descrizione,Categoria,Importo,Tipo
+01/10/2024,Stipendio,Lavoro,2450.00,Entrata
+01/10/2024,Affitto,Casa,850.00,Uscita
+02/10/2024,Spesa supermercato Conad,Alimentari,67.50,Uscita
+02/10/2024,Benzina Esso,Trasporti,55.00,Uscita
+03/10/2024,Caffè bar,Alimentari,1.50,Uscita
+03/10/2024,Pranzo pizzeria,Ristorazione,15.00,Uscita
+03/10/2024,Bolletta luce,Utenze,89.30,Uscita
+04/10/2024,Spesa Esselunga,Alimentari,82.40,Uscita
+04/10/2024,Farmacia - medicinali,Salute,23.80,Uscita
+05/10/2024,Abbonamento palestra,Sport,45.00,Uscita
+05/10/2024,Caffè bar,Alimentari,1.50,Uscita
+05/10/2024,Aperitivo,Svago,8.00,Uscita
+06/10/2024,Spesa Lidl,Alimentari,45.30,Uscita
+06/10/2024,Cinema biglietti,Svago,18.00,Uscita
+06/10/2024,Popcorn cinema,Svago,7.50,Uscita
+07/10/2024,Pranzo al sacco - bar,Ristorazione,6.50,Uscita
+07/10/2024,Ricarica telefonica,Telefonia,15.00,Uscita
+08/10/2024,Spesa MD,Alimentari,38.90,Uscita
+08/10/2024,Barbiere,Cura personale,25.00,Uscita
+09/10/2024,Benzina Q8,Trasporti,60.00,Uscita
+09/10/2024,Caffè bar,Alimentari,1.50,Uscita
+10/10/2024,Spesa Carrefour,Alimentari,95.60,Uscita
+10/10/2024,Pizza asporto,Ristorazione,12.00,Uscita
+11/10/2024,Bolletta gas,Utenze,125.40,Uscita
+11/10/2024,Libro libreria,Cultura,18.50,Uscita
+12/10/2024,Pranzo ristorante,Ristorazione,28.00,Uscita
+12/10/2024,Caffè,Alimentari,1.50,Uscita
+12/10/2024,Vendita oggetto usato,Altro,45.00,Entrata
+13/10/2024,Spesa Coop,Alimentari,71.20,Uscita
+13/10/2024,Prodotti pulizia casa,Casa,22.80,Uscita
+14/10/2024,Parrucchiere,Cura personale,35.00,Uscita
+14/10/2024,Aperitivo con amici,Svago,12.00,Uscita
+15/10/2024,Bonus aziendale,Lavoro,150.00,Entrata
+15/10/2024,Spesa Penny Market,Alimentari,41.50,Uscita
+15/10/2024,Abbonamento Netflix,Intrattenimento,12.99,Uscita
+16/10/2024,Caffè bar,Alimentari,1.50,Uscita
+16/10/2024,Pranzo pausa lavoro,Ristorazione,9.50,Uscita
+16/10/2024,Parcheggio,Trasporti,3.00,Uscita
+17/10/2024,Spesa Eurospin,Alimentari,52.30,Uscita
+17/10/2024,Farmacia - integratori,Salute,18.90,Uscita
+18/10/2024,Abbonamento Spotify,Intrattenimento,9.99,Uscita
+18/10/2024,Cena ristorante giapponese,Ristorazione,42.00,Uscita
+19/10/2024,Benzina Tamoil,Trasporti,58.00,Uscita
+19/10/2024,Lavaggio auto,Trasporti,8.00,Uscita
+20/10/2024,Spesa Conad,Alimentari,88.70,Uscita
+20/10/2024,Bolletta acqua,Utenze,45.60,Uscita
+20/10/2024,Rimborso spese,Lavoro,35.50,Entrata
+21/10/2024,Caffè bar,Alimentari,1.50,Uscita
+21/10/2024,Abbonamento Amazon Prime,Intrattenimento,4.99,Uscita
+22/10/2024,Spesa Aldi,Alimentari,36.80,Uscita
+22/10/2024,Pasticceria - dolci,Alimentari,12.00,Uscita
+23/10/2024,Assicurazione auto,Assicurazioni,95.00,Uscita
+23/10/2024,Pranzo pizzeria,Ristorazione,14.00,Uscita
+24/10/2024,Spesa Esselunga,Alimentari,79.40,Uscita
+24/10/2024,Vestiti Zara,Abbigliamento,65.00,Uscita
+25/10/2024,Caffè bar,Alimentari,1.50,Uscita
+25/10/2024,Cinema,Svago,9.00,Uscita
+25/10/2024,Freelance progetto,Lavoro,320.00,Entrata
+26/10/2024,Spesa Lidl,Alimentari,44.20,Uscita
+26/10/2024,Ristorante,Ristorazione,35.00,Uscita
+26/10/2024,Taxi,Trasporti,18.00,Uscita
+27/10/2024,Abbonamento palestra,Sport,45.00,Uscita
+27/10/2024,Integratori sportivi,Sport,28.50,Uscita
+28/10/2024,Spesa Carrefour,Alimentari,91.30,Uscita
+28/10/2024,Farmacia,Salute,15.60,Uscita
+29/10/2024,Benzina Eni,Trasporti,62.00,Uscita
+29/10/2024,Caffè bar,Alimentari,1.50,Uscita
+30/10/2024,Spesa Coop,Alimentari,68.90,Uscita
+30/10/2024,Regalo compleanno,Regali,45.00,Uscita
+30/10/2024,Abbonamento internet,Telefonia,29.90,Uscita
+31/10/2024,Cena Halloween,Ristorazione,32.00,Uscita
+31/10/2024,Decorazioni Halloween,Casa,12.50,Uscita
+01/11/2024,Stipendio,Lavoro,2450.00,Entrata
+02/11/2024,Spesa supermercato,Alimentari,73.20,Uscita
+02/11/2024,Bar pasticceria,Alimentari,6.50,Uscita
+03/11/2024,Pranzo fuori,Ristorazione,16.50,Uscita
+03/11/2024,Libreria - romanzo,Cultura,15.00,Uscita
+04/11/2024,Spesa Eurospin,Alimentari,48.60,Uscita
+04/11/2024,Prodotti igiene,Cura personale,18.40,Uscita
+05/11/2024,Caffè bar,Alimentari,1.50,Uscita
+05/11/2024,Aperitivo,Svago,10.00,Uscita
+05/11/2024,Bolletta telefono,Telefonia,25.00,Uscita
+06/11/2024,Spesa MD,Alimentari,39.80,Uscita
+06/11/2024,Pizza a domicilio,Ristorazione,18.00,Uscita
+07/11/2024,Benzina IP,Trasporti,57.00,Uscita
+07/11/2024,Autolavaggio,Trasporti,10.00,Uscita
+08/11/2024,Spesa Conad,Alimentari,84.50,Uscita
+08/11/2024,Farmacia,Salute,21.30,Uscita
+09/11/2024,Ristorante cinese,Ristorazione,26.00,Uscita
+09/11/2024,Caffè bar,Alimentari,1.50,Uscita
+10/11/2024,Spesa Penny,Alimentari,42.70,Uscita
+10/11/2024,Giornali edicola,Cultura,8.50,Uscita
+11/11/2024,Scarpe Nike,Abbigliamento,89.00,Uscita
+11/11/2024,Parcheggio centro,Trasporti,5.00,Uscita
+12/11/2024,Spesa Lidl,Alimentari,55.30,Uscita
+12/11/2024,Pranzo sushi,Ristorazione,38.00,Uscita
+13/11/2024,Caffè bar,Alimentari,1.50,Uscita
+13/11/2024,Teatro biglietti,Cultura,35.00,Uscita
+14/11/2024,Spesa Esselunga,Alimentari,77.90,Uscita
+14/11/2024,Mercatino vintage,Abbigliamento,25.00,Uscita
+15/11/2024,Benzina Q8,Trasporti,61.00,Uscita
+15/11/2024,Bar cornetto,Alimentari,2.50,Uscita
+16/11/2024,Spesa Aldi,Alimentari,46.20,Uscita
+16/11/2024,Ristorante,Ristorazione,31.00,Uscita
+16/11/2024,Vendita libri usati,Altro,28.00,Entrata
+17/11/2024,Abbonamento Audible,Intrattenimento,9.99,Uscita
+17/11/2024,Caffè bar,Alimentari,1.50,Uscita
+18/11/2024,Spesa Carrefour,Alimentari,93.40,Uscita
+18/11/2024,Pasticceria,Alimentari,14.50,Uscita
+19/11/2024,Manutenzione auto,Trasporti,180.00,Uscita
+19/11/2024,Pranzo panino,Ristorazione,7.00,Uscita
+20/11/2024,Spesa Coop,Alimentari,66.80,Uscita
+20/11/2024,Cinema 3D,Svago,12.00,Uscita
+21/11/2024,Caffè bar,Alimentari,1.50,Uscita
+21/11/2024,Corso online,Formazione,49.00,Uscita
+22/11/2024,Spesa Eurospin,Alimentari,51.20,Uscita
+22/11/2024,Gelateria,Alimentari,6.00,Uscita

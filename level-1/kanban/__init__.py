@@ -1,0 +1,1 @@
+# Pacchetto kanban (vuoto/placeholder).
