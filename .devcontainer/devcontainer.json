@@ -11,7 +11,7 @@
     }
   },
   "updateContentCommand": "bash -lc 'python -V || true; pip -V || true; node -v || true; npm -v || true'",
-  "postCreateCommand": "bash -lc '\nset -e\nif [ -f requirements.txt ]; then echo Installing Python deps...; pip install -U pip && pip install -r requirements.txt; else echo No requirements.txt found; fi\nif [ -f package.json ]; then echo Installing npm deps...; npm install; else echo No package.json found; fi\n'",
+  "postCreateCommand": "bash -lc '\nset -e\nif [ -f requirements.txt ]; then echo Installing Python deps...; pip install -U pip && pip install -r requirements.txt; else echo No requirements.txt found; fi\nif [ -f package.json ]; then echo Installing npm deps...; . \"${NVM_DIR:-/usr/local/share/nvm}\"/nvm.sh 2>/dev/null || true; npm install; else echo No package.json found; fi\n'",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -21,7 +21,9 @@
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "ms-azuretools.vscode-docker",
-        "editorconfig.editorconfig"
+        "editorconfig.editorconfig",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
       ],
       "settings": {
         "editor.formatOnSave": true,
