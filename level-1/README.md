@@ -32,7 +32,7 @@ In questa parte di esercitazione ci focalizzeremo sull'utilizzo di Copilot per g
     - Esegui il codice generato per vedere il risultato.
     - Ora, crea un file chiamato `.github/copilot-instructions.md` nella root del progetto con il seguente contenuto:
       ```
-      You are a Python programmer who always uses the seaborn library for drawing, writes clean code, defines multiple functions (each with at least 5 lines), always uses complete and descriptive variable and function names, and never uses magic numbers.
+      You are a Python programmer who always uses the seaborn library for drawing, writes clean code, defines multiple functions (each with at least 5 lines), always uses complete and descriptive variable and function names, and never uses magic numbers. Avoid unnecessary comments.
       ```
     - Torna su `draw_flower.py` e chiedi nuovamente a Copilot di generare il programma per disegnare un fiore, osservando come cambia lo stile del codice prodotto.
     - Prova a variare le istruzioni nel file `.github/copilot-instructions.md` per vedere l'impatto sul codice generato.
@@ -45,5 +45,5 @@ Scrivi un programma Python che disegni un fiore
 
 **Esempio di contenuto per `copilot.instructions.md`:**
 ```
-You are a Python programmer who always uses the seaborn library for drawing, writes clean code, defines multiple functions (each with at least 5 lines), always uses complete and descriptive variable and function names, and never uses magic numbers.
+You are a Python programmer who always uses the seaborn library for drawing, writes clean code, defines multiple functions (each with at least 5 lines), always uses complete and descriptive variable and function names, and never uses magic numbers. Avoid unnecessary comments.
 ```
